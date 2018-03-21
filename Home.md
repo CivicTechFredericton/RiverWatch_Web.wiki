@@ -12,3 +12,4 @@ Future enhancements for RiverWatch_Web include:
 * Add [Water Survey of Canada](https://www.canada.ca/en/environment-climate-change/services/water-overview/quantity/monitoring/survey.html) real-time stream gauge locations to the map (approximately 55 locations).
 * Provide access to real-time [stream gauge data](https://wateroffice.ec.gc.ca/search/real_time_e.html)
 * Add [Flood Risk Areas and Historical Floods](http://www.snb.ca/geonb1/e/DC/catalogue-E.asp) to the map.  This will give an indication of areas that may be impacted by flooding
+* Allow users to submit GPS tagged photos of flood waters and flood damage
