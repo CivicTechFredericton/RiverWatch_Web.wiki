@@ -7,3 +7,7 @@ RiverWatch_web was created to replace an older website that was built with Adobe
 
 **The production version of the RiverWatch_Web website is hosted by Service New Brunswick at [geonb.snb.ca/rwm](http://geonb.snb.ca/rwm)**
 
+## RoadMap
+Future enhancements for RiverWatch_Web include:
+* Add [Water Survey of Canada](https://www.canada.ca/en/environment-climate-change/services/water-overview/quantity/monitoring/survey.html) real-time stream gauge locations to the map (approximately 55 locations).
+* Provide access to real-time [stream gauge data](https://wateroffice.ec.gc.ca/search/real_time_e.html)
