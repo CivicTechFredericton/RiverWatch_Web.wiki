@@ -1,1 +1,1 @@
-            ![Civic Tech Fredericton logo](https://www.civictechfredericton.com/uploads/2/5/8/0/25806130/ctf-logo-rgb.png)
+![Civic Tech Fredericton logo](https://www.civictechfredericton.com/uploads/2/5/8/0/25806130/ctf-logo-rgb.png)
