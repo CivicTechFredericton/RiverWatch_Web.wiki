@@ -17,11 +17,11 @@ Future enhancements for RiverWatch_Web include:
 * Provide access to real-time [stream gauge data](https://wateroffice.ec.gc.ca/search/real_time_e.html)
 * Add [Flood Risk Areas and Historical Floods](http://www.snb.ca/geonb1/e/DC/catalogue-E.asp) to the map.  This will give an indication of areas that may be impacted by flooding
 * Modify XML schema for alert.xml to support two new values: 1)date issued, and 2)date of next forecast
-    * GNB will require support to modify program used to generate XML files
+    * GNB will require support to modify or rewrite the program used to generate XML files
     * GNB produces 2 CSV files which are used as input to generate the alert.xml file:
         * 1 CSV file for the Upper basin
         * 1 CSV file for the Lower basin
-* Modify alert.xml to include current water levels (no forecast) for 4 new sites in the middle basin:
+* Modify alert.xml to include current water levels (but no forecast) for 4 new sites in the middle basin:
     * Perth Andover
     * Simonds
     * Hartland
