@@ -1,6 +1,6 @@
 ## RoadMap
 Future enhancements for RiverWatch_Web include:
-* **IN PROGRESS** Replace Google Maps API with ArcGIS JavaScript API to support additional map data and functionality
+* **IN PROGRESS:**  Replace Google Maps API with ArcGIS JavaScript API to support additional map data and functionality
 * Pan and zoom map automatically to a single flood forecast location when moving from a bar chart to the map
     * Perhaps add a "View on Map" link to each bar chart
 * Add [Water Survey of Canada](https://www.canada.ca/en/environment-climate-change/services/water-overview/quantity/monitoring/survey.html) real-time stream gauge locations to the map (approximately 55 locations).
