@@ -21,6 +21,8 @@
     * Simonds
     * Hartland
     * Woodstock
+* Create a database of past water level data for the 19 forecast locations (This may already exist in the Water Survey of Canada Hydat database)
+* Provide access to past water level data - perhaps a check box on each graph labelled "last year's water level"
 * Allow users to submit GPS tagged photos of flood waters and flood damage
 
 **Completed enhancements for RiverWatch_Web include:**
